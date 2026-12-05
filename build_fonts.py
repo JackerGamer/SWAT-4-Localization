@@ -14,8 +14,8 @@ LOCAL_FONT_DIR = Path(
     os.environ.get("MISANS_DIR")
     or Path(os.environ.get("LOCALAPPDATA", "")) / "Microsoft" / "Windows" / "Fonts"
 )
-OUTPUT_DIR = Path(__file__).resolve().parent / "Fonts"
-LOCALIZATION_DIR = Path(__file__).resolve().parent / "Simplified Chinese"
+OUTPUT_DIR = Path(__file__).resolve().parent / "fonts"
+LOCALIZATION_DIR = Path(__file__).resolve().parent / "sch"
 SWAT_TARGET_BOUNDS = (0, 700)
 
 

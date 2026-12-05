@@ -1,29 +1,17 @@
-# Windows / Explorer
+# OS and editor files
 Thumbs.db
 Desktop.ini
-
-# Editor and temporary files
 *.tmp
-*.temp
 *.bak
-*.orig
 *~
 
-# Logs
-*.log
-
-# Python bytecode and caches
+# Python
 __pycache__/
 *.py[cod]
 
-# Generated comparison/output folders
-diff/
-out/
-tmp/
-temp/
-
-# Font files: third-party or generated locally, never redistributed here
-Fonts/
+# Fonts: third-party or generated locally, never committed
+fonts/
 *.ttf
 *.otf
 *.utx
+*_utx

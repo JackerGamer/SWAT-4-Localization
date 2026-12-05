@@ -1,1 +1,1 @@
-ucc execmacro simplifiedchinesefonts.exec -nobind
+ucc execmacro simplechinesefonts.exec -nobind

@@ -5,7 +5,7 @@
 - 以英文原文为准，简体和繁体各自对照英文翻译，不要直接互相转换。
 - 繁体中文沿用现有繁中译文的用语，只更正明显错误。
 - 标记、占位符、资源路径、配置语法等按原格式保留。
-- 中文语句使用全角标点，英文语句则使用半角标点。
+- 中文语句使用全角标点，英文语句则使用半角标点；繁体中文的括号和引号沿用原有的半角写法。
 - 简体中文和英文、数字、半角标点之间须添加空格；繁体中文沿用原有写法，不加空格。
 - 含中文的文本里，空格一律用不换行空格（U+00A0）；键位标记 `[k=…]` 内和数组引号外保持普通空格。游戏自动换行时，一行里出现普通空格后就只在空格处断行。
 - 乘号用“×”（如 5.7×28 毫米、C2（×3））；分辨率选项保留“x”。
@@ -17,7 +17,7 @@
 |---|---|---|---|
 | Space Key | 空格键 | 空白鍵 | 完整键名中文化。 |
 | Backspace | 退格键 | 退格鍵 | 完整键名中文化。 |
-| Control Key | 控制键 | Ctrl鍵 | 完整键名中文化。 |
+| Control Key | Ctrl 键 | Ctrl鍵 |  |
 | Ctrl | Ctrl | Ctrl | 组合键中保留缩写。 |
 | Shift | Shift | Shift | 组合键中保留。 |
 | Alt | Alt | Alt | 组合键中保留。 |
@@ -65,7 +65,7 @@
 | Downed officer | 倒下的警员 | 倒地的警官 |  |
 | Dead | 死亡 | 死亡 | 状态。 |
 | Restrained | 已约束 | 已逮捕 / 已羈押 | 已用手铐控制的状态。 |
-| Compliant / Complied | 已服从 | 聽從指示 | 指角色已听从命令。 |
+| Compliant / Complied | 已服从 | 願意聽從我們的指示 | 指角色已听从命令。 |
 | Incapacitated | 丧失行动能力 | 喪失行動能力 |  |
 | Injured | 受伤 | 受傷 |  |
 | Healthy | 健康 | 健康 |  |
@@ -90,7 +90,7 @@
 | Score / Scores | 分数 | 分數 |  |
 | Ranking | 评级 | 等級 |  |
 | Penalty | 扣分 | 減分 |  |
-| Bonus | 加分 | 加分 |  |
+| Bonus | 加分 | 特殊獎勵 |  |
 
 ## 游戏模式与任务类型
 
@@ -162,7 +162,6 @@
 | Pistol Grip Pump Shotgun | 手枪握把泵动式霰弹枪 | 手槍握把滑桿式散彈槍 |  |
 | Gal Sub-machinegun | 加尔冲锋枪 | Gal衝鋒槍 |  |
 | AK-47 Machinegun | AK-47 步枪 | AK-47步槍 | 原文为 Machinegun，但 AK 应为步枪。 |
-| In service | 仍在使用 | 仍在使用 | 武器语境。 |
 | AK74 | AK-74 | AK74 | 按常见枪名规范化。 |
 | AK74su | AKS-74U | AK74su | 按常见枪名规范化。 |
 | GB53 | GB53 | GB53 | 虚构/改名武器，保留游戏内名称。 |
@@ -276,7 +275,6 @@
 | Fall In | 跟随 | 跟隨 | 快速命令。 |
 | Clear | 清场 | 確認安全 / 安全 | 命令译作 `清场`；回应或状态报告译作 `安全`。 |
 | Clear a room | 清查房间 | 確認房間安全 | `Clear` 后接具体场景/区域时用 `清查`。 |
-| Clear the building | 清查建筑 | 確認建築物安全 |  |
 | Area clear | 区域安全 | 區域安全 | 状态报告。 |
 | Room clear | 房间安全 | 房間安全 | 状态报告。 |
 | All clear | 现场安全 | 全區安全 | 状态报告。 |
@@ -348,7 +346,7 @@
 | Medical attention | 医疗处置 | 醫療照護 |  |
 | Breacher | 破门手 | 爆破者 |  |
 | Trailers | 后队 / 接应人员 | 後隊 / 後續接應人員 | 随队行动时指后队；TOC 回应中指后续接应人员。 |
-| Drop your weapon(s) | 放下武器 | 放下武器 |  |
+| Drop your weapon(s) | 放下武器 | 放下你的武器 |  |
 | Get down | 趴下 | 跪下 |  |
 | Hands up | 把手举起来 | 把手舉高 |  |
 | Stay down | 趴着别动 | 跪下 / 保持低姿態 |  |
@@ -364,7 +362,6 @@
 | Waiting for other players | 正在等待其他玩家 | 等待其他玩家中 |  |
 | Searching for available maps | 正在搜索可用地图 | 搜尋可使用的地圖中 |  |
 | Mission completed | 任务完成 | 任務完成 |  |
-| Mission failed | 任务失败 | 任務失敗 |  |
 | In Progress | 正在进行 | 進行中 |  |
 | Completed | 已完成 | 完成 |  |
 | Failed | 已失败 | 失敗 |  |
@@ -461,9 +458,8 @@
 
 | 英文 | 简体中文 | 繁体中文 | 备注 |
 |---|---|---|---|
-| Complete Mission | 完成任务 | 完成任務 |  |
 | Score of A required to advance | 需要 A 分才能过关 | 需要獲得A分，才能進階 |  |
-| Required score: A | 所需分数：A | 所需分數：A |  |
+| Required score: A | 所需分数：A | 需要分數：A |  |
 | Suspects arrested | 已逮捕嫌犯 | 逮捕嫌犯 |  |
 | Suspects incapacitated | 嫌犯丧失行动能力 | 嫌犯無法行動 |  |
 | Suspects neutralized | 已制伏嫌犯 | 嫌犯已死亡 |  |
@@ -476,8 +472,8 @@
 | Unauthorized use of deadly force | 未经授权使用致命武力 | 未經許可使用致命武力 |  |
 | Unauthorized use of force | 未经授权使用武力 | 未經許可使用武力 |  |
 | Failed to report a downed officer | 未报告倒下的警员 | 沒有回報倒地的警官 |  |
-| Failed to prevent destruction of evidence | 未阻止证据被销毁 | 阻止證據被摧毀失敗 |  |
-| Failed to apprehend fleeing suspect | 未逮捕逃跑的嫌犯 | 逮捕逃跑的嫌犯失敗 |  |
+| Failed to prevent destruction of evidence | 未能阻止证据被销毁 | 阻止證據被摧毀失敗 |  |
+| Failed to apprehend fleeing suspect | 未能抓获逃跑的嫌犯 | 逮捕逃跑的嫌犯失敗 |  |
 | Rank | 名次 | 排名 | 多人统计提示；不同于评级。 |
 | Arrests | 逮捕数 | 逮捕數 | 多人统计提示。 |
 | Times Arrested | 被逮捕次数 | 被逮捕數 | 多人统计提示。 |
@@ -537,12 +533,9 @@
 | Demand | 要求 | 要求 | 谈判语境。 |
 | Deadline | 期限 | 期限 | 谈判语境。 |
 | Negotiations | 谈判 | 協商 |  |
-| Surround and call out | 包围并喊话 | 包圍並呼籲投案 |  |
 | Hostage exchanged | 交换人质 | 交換人質 | 时间线语境。 |
-| Wounded victim | 受伤人员 | 受傷人員 | 简报语境。 |
 | Accurate count | 确切人数 | 確切人數 |  |
-| Precise numbers are unknown | 具体人数不详 | 確切人數不明 |  |
-| Side A, Level B | 第 A 面第 B 层 | B樓的第A面 |  |
+| Side A, Level B | 第 A 面第 B 层 | B樓第A面 / 第A面，第B層 |  |
 | Sex | 性别 | 性別 | 人物资料字段，写作 `性别：男/女`。 |
 | Descent | 族裔 | 血統 | 人物资料字段，写作 `族裔：欧洲人/亚洲人/西班牙人`。 |
 | Hair | 头发 | 髮色 | 人物资料字段。 |

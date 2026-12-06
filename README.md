@@ -1,6 +1,6 @@
-# SWAT 4 简体中文本地化
+# SWAT 4 中文本地化
 
-《SWAT 4》及资料片《The Stetchkov Syndicate》的简体中文本地化文本，以及生成中文字体包的工具。
+《SWAT 4》及资料片《The Stetchkov Syndicate》的中文本地化文本，以及生成中文字体包的工具。
 
 ## 目录结构
 
@@ -13,7 +13,7 @@
 | `<语言>/expansion/` | 资料片，15 个文件 + `maps/` 44 个，对应游戏的 `ContentExpansion/System/` |
 | `STYLE_GUIDE.md` | 风格指南与术语表 |
 | `build_fonts.py` | 由 MiSans 生成 `Pix`、`PixBd`、`Swat` 字体 |
-| `ConvertFonts.bat`、`SimpleChineseFonts.exec` | 用 `ucc` 生成字体包 |
+| `ConvertChineseFonts.bat`、`ChineseFonts.exec` | 用 `ucc` 生成字体包 |
 
 语言目录名即游戏的语言代码（`Language=sch`）。
 
@@ -37,7 +37,7 @@ py build_fonts.py
 
 脚本默认从 `%LOCALAPPDATA%\Microsoft\Windows\Fonts\` 读取 MiSans，可用 `MISANS_DIR` 环境变量另行指定。它会根据 `sch/` 中用到的字符调整字形度量，输出 `fonts/Pix.ttf`、`fonts/PixBd.ttf`、`fonts/Swat.ttf`。
 
-安装这三个字体和 `DS-Digital`，用 `ConvertFonts.bat`、`SimpleChineseFonts.exec` 替换游戏 `System` 目录中的同名文件，然后运行 `ConvertFonts.bat`，生成 `..\Textures\SwatFonts.sch_utx`。
+安装这三个字体和 `DS-Digital`，将 `ConvertChineseFonts.bat`、`ChineseFonts.exec` 复制到游戏的 `System` 目录，然后运行 `ConvertChineseFonts.bat`，生成 `..\Textures\SwatFonts.sch_utx`。
 
 字体包只包含所在 `System` 目录中 `*.sch` 用到的字符，因此要先复制译文，再在 `Content/System/` 和 `ContentExpansion/System/` 中各运行一次。资料片有一百多个原版没有的字，不能共用原版的字体包。
 

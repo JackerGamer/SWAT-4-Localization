@@ -12,8 +12,7 @@
 | `<语言>/base/` | 原版，9 个文件 + `maps/` 30 个，对应游戏的 `Content/System/` |
 | `<语言>/expansion/` | 资料片，15 个文件 + `maps/` 44 个，对应游戏的 `ContentExpansion/System/` |
 | `STYLE_GUIDE.md` | 风格指南与术语表 |
-| `build_fonts.py` | 由 MiSans 生成 `Pix`、`PixBd`、`Swat` 字体 |
-| `ConvertChineseFonts.bat`、`ChineseFonts.exec` | 用 `ucc` 生成字体包 |
+| `build_fonts.py` | 生成中文字体包 `SwatFonts.sch_utx`、`SwatFonts.tch_utx` |
 
 语言目录名即游戏的语言代码（`Language=sch`）。
 
@@ -21,25 +20,27 @@
 
 1. 备份游戏文件。
 2. 将 `sch/base/` 和 `sch/expansion/` 中的文件（连同 `maps/` 中的文件）分别平铺复制到游戏的 `Content/System/` 和 `ContentExpansion/System/`；繁体中文改用 `tch/`。
-3. 按下文为原版和资料片各生成一份字体包。
+3. 按下文生成字体包，并放入游戏的 `Content/Textures/`（资料片也从这里读取）。
 4. 将游戏配置中的 `Language` 设为 `sch`（繁体中文为 `tch`）。
 
 ## 生成字体
 
-仓库不含任何字体文件；字体放在本地的 `fonts/` 目录，该目录已被 Git 忽略。
+仓库不含任何字体文件，生成的字体包放在本地的 `fonts/` 目录，该目录已被 Git 忽略。
 
-需要：Python 3 与 [`fonttools`](https://github.com/fonttools/fonttools)、[MiSans](https://hyperos.mi.com/font/)（Regular、Demibold、Bold）、`DS-Digital`，以及能运行 `ucc` 的 SWAT 4。
+需要：Python 3 与 [`fonttools`](https://github.com/fonttools/fonttools)、[Pillow](https://python-pillow.org/)、[NumPy](https://numpy.org/)，[MiSans](https://hyperos.mi.com/font/)（Regular、Demibold、Bold），以及已安装的 SWAT 4。
 
 ```powershell
-py -m pip install fonttools
-py build_fonts.py
+py -m pip install fonttools pillow numpy
+py build_fonts.py --game "<SWAT 4 安装目录>" --install
 ```
 
-脚本默认从 `%LOCALAPPDATA%\Microsoft\Windows\Fonts\` 读取 MiSans，可用 `MISANS_DIR` 环境变量另行指定。它会根据 `sch/` 中用到的字符调整字形度量，输出 `fonts/Pix.ttf`、`fonts/PixBd.ttf`、`fonts/Swat.ttf`。
+脚本直接按游戏的 Unreal 包格式写出 `fonts/SwatFonts.sch_utx` 和 `fonts/SwatFonts.tch_utx`，不需要 `ucc`，也不需要安装字体或先复制译文：
 
-安装这三个字体和 `DS-Digital`，将 `ConvertChineseFonts.bat`、`ChineseFonts.exec` 复制到游戏的 `System` 目录，然后运行 `ConvertChineseFonts.bat`，生成简体字体包 `..\Textures\SwatFonts.sch_utx` 和繁体字体包 `..\Textures\SwatFonts.tch_utx`。
+- `Swat`、`pix`、`pixbd` 系列由 MiSans Bold、Regular、Demibold 绘制，行高与英文原版一致，字号和基线在脚本的 `FONTS` 中调整。界面文字框大致只显示英文大写字母所占的高度，`Swat` 系列不宜超出太多。
+- `SwatLCD` 系列（只用于数字）从游戏的 `Content/Textures/SwatFonts.utx` 原样复制。
+- 字符集取自 `sch/`（或 `tch/`）中原版和资料片的全部译文，同一个字体包两边通用。
 
-字体包只包含所在 `System` 目录中 `*.sch`（或 `*.tch`）用到的字符，因此要先复制译文，再在 `Content/System/` 和 `ContentExpansion/System/` 中各运行一次。资料片有一百多个原版没有的字，不能共用原版的字体包。
+`--install` 把字体包复制到游戏的 `Content/Textures/`，不加则只生成到 `fonts/`。可以只生成一种语言，如 `py build_fonts.py sch --game ...`。MiSans 默认从系统和当前用户的字体目录查找，可用 `--font-dir` 另行指定；游戏目录也可以用 `SWAT4_DIR` 环境变量指定。
 
 ## 参与翻译
 
@@ -47,6 +48,7 @@ py build_fonts.py
 
 - 以英文原文为准，简体和繁体不要直接互相转换。
 - 保持 UTF-16 LE（带 BOM）编码和 CRLF 换行。
+- 含中文的文本里，空格用不换行空格（U+00A0），否则游戏不能在中文处换行，详见风格指南。
 - 保留标记、占位符、资源路径和配置语法。
 - `GUI`、`SwatAmmo`、`SwatProtectiveEquipment` 由原版和资料片共用，`base/` 与 `expansion/` 中的两份须保持一致。
 - 新增字符后要重新生成字体，否则游戏中会显示为空白。

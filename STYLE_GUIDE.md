@@ -54,9 +54,9 @@
 | TOC | TOC | Tactical Operations Center，战术行动中心。 |
 | Command Post | 指挥所 | 调度/行动现场语境。 |
 | CP | 指挥所 / 封锁线 | 依上下文判断：`Command Post` 译 `指挥所`；`Containment Perimeter` 译 `封锁线`。 |
-| Adam | 亚当 | 调度呼号，直译。 |
-| Boy | 男孩 | 调度呼号，直译。 |
-| Truck 1 | 卡车一号 | 调度呼号，直译。 |
+| Adam | A | 呼号字母；`32 Adam` 译 `32A`，单独出现译 `A 车`。 |
+| Boy | B | 呼号字母；单独出现译 `B 车`。 |
+| Truck 1 | 1 号卡车 | 呼号。 |
 | DOA | 死亡 / 死者 | 按语境译；`looks DOA` 译“疑似死亡”。 |
 | Downed officer | 倒下的警员 |  |
 | Dead | 死亡 | 状态。 |

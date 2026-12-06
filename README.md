@@ -21,6 +21,11 @@
 1. 将 `sch/base/` 和 `sch/expansion/` 中的文件（连同 `maps/` 中的文件）分别平铺复制到游戏的 `Content/System/` 和 `ContentExpansion/System/`；繁体中文改用 `tch/`。
 2. 按下文生成字体包并装入游戏。
 3. 将 `Content/System/Swat4.ini` 和 `ContentExpansion/System/Swat4X.ini` 中的 `Language` 设为 `sch`（繁体中文为 `tch`）。
+4. 在 `Swat4X.ini` 的 `[Engine.Engine]` 下加一行 `SpeechLanguage=int`，否则资料片没有语音和音乐。
+
+### 可选：任务中打开设置时不播放音乐
+
+游戏原本在任何场景打开设置界面都会播放音乐。在 `Content/System/SoundEffects.ini` 和 `ContentExpansion/System/SoundEffects.ini` 的 `[PlayerControllerUIMenuLoop_SettingsMenu]` 末尾加一行 `Context=Level_swat_splashscene`，即只在主菜单播放。
 
 ## 生成字体
 

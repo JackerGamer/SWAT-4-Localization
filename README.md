@@ -18,6 +18,8 @@
 
 ## 安装
 
+可以从 [Releases](https://github.com/JackerGamer/SWAT-4-Localization/releases) 下载对应语言的压缩包（已含字体包），解压到游戏目录后完成下面第 3、4 步；也可以从仓库安装：
+
 1. 将 `sch/base/` 和 `sch/expansion/` 中的文件（连同 `maps/` 中的文件）分别平铺复制到游戏的 `Content/System/` 和 `ContentExpansion/System/`；繁体中文改用 `tch/`。
 2. 按下文生成字体包并装入游戏。
 3. 将 `Content/System/Swat4.ini` 和 `ContentExpansion/System/Swat4X.ini` 中的 `Language` 设为 `sch`（繁体中文为 `tch`）。

@@ -15,3 +15,6 @@ fonts/
 *.otf
 *.utx
 *_utx
+
+# Release packages
+dist/

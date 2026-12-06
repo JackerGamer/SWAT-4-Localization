@@ -25,7 +25,6 @@
 | SWAT | SWAT |  |
 | Suspect | 嫌犯 |  |
 | Officer | 警员 |  |
-| SWAT veteran / member | 在 SWAT 任职 / 加入 SWAT | 人员经历。 |
 | Civilian | 平民 |  |
 | Hostage | 人质 |  |
 | VIP | VIP | 标签括注用 `（VIP）`。 |
@@ -35,22 +34,20 @@
 | Leader | 队长 |  |
 | Reinforcements | 增援 |  |
 | Mission | 任务 |  |
-| Objective | 目标 | 必要时可用 `任务目标`。 |
+| Objective | 任务目标 |  |
 | Campaign | 战役 | 主线/生涯进度语境。 |
 | Career | 生涯 | 主菜单/战役入口。 |
 | Playthrough | 流程 | 战役进度语境。 |
 | Procedure | 程序 | 评分/流程规范语境。 |
 | Scenario | 场景 | 自定义任务语境。 |
-| Pack | 任务包 | 自定义任务/场景分组语境。 |
-| Mission Pack | 任务包 |  |
+| Pack / Mission Pack | 任务包 | 自定义任务/场景分组语境。 |
 | Expansion Pack | 扩展包 | 内容资料片语境，不译作任务包。 |
 | Loadout | 装备配置 |  |
 | Primary Weapon | 主武器 |  |
 | Primary Ammo | 主武器弹药 | 装备槽位。 |
-| Backup Weapon | 副武器 | 装备和键位界面统一用词。 |
+| Backup Weapon / Secondary Weapon | 副武器 |  |
 | Backup Ammo | 副武器弹药 | 装备槽位。 |
-| Secondary Weapon | 副武器 |  |
-| Evidence | 证据 |  |
+| Evidence | 证据 | 动词用 `收集`。 |
 | Weapon secured | 已收缴武器 |  |
 | Secure Evidence | 收集证据 | 动作反馈。 |
 | Report status to TOC | 向 TOC 报告状态 |  |
@@ -64,11 +61,11 @@
 | Downed officer | 倒下的警员 |  |
 | Dead | 死亡 | 状态。 |
 | Restrained | 已约束 | 已用手铐控制的状态。 |
-| Compliant | 已服从 | 指角色已听从命令。 |
+| Compliant / Complied | 已服从 | 指角色已听从命令。 |
 | Incapacitated | 丧失行动能力 |  |
 | Injured | 受伤 |  |
 | Healthy | 健康 |  |
-| Neutralized | 已制服 | 对象死亡时用 `杀死` / `击杀`。 |
+| Neutralized | 已制伏 | 对象死亡时用 `杀死` / `击杀`。 |
 | Morale | 士气 | AI 服从机制。 |
 | Arrest | 逮捕 |  |
 | Capture | 抓住 | VIP 模式中指嫌犯控制 VIP。 |
@@ -77,19 +74,16 @@
 | Escort | 护送 |  |
 | Escape point | 撤离点 | VIP 语境。 |
 | Exit | 出口 | Smash and Grab 语境。 |
-| Briefcase | 公文包 | Smash and Grab 目标物。 |
-| Case | 公文包 | Smash and Grab 目标物，与 `Briefcase` 统一。 |
+| Briefcase / Case | 公文包 | Smash and Grab 目标物。 |
 | Bomb | 炸弹 |  |
-| Defuse | 拆除 | 炸弹语境。 |
-| Disarm | 拆除 | 炸弹语境，与 `Defuse` 统一。 |
+| Defuse / Disarm | 拆除 | 炸弹语境。 |
 | Disable | 解除 | 陷阱/装置语境。 |
-| Vote | 投票 | 可组成 `发起投票`、`投票通过`。 |
-| Referendum | 投票 | 多人投票机制，与 `Vote` 统一。 |
+| Vote / Voting / Referendum | 投票 | 可组成 `发起投票`、`投票通过`。 |
 | Admin | 管理员 |  |
 | Server | 服务器 |  |
 | Dedicated server | 专用服务器 |  |
 | Round | 回合 |  |
-| Score | 分数 |  |
+| Score / Scores | 分数 |  |
 | Ranking | 评级 |  |
 | Penalty | 扣分 |  |
 | Bonus | 加分 |  |
@@ -104,8 +98,7 @@
 | High Risk Warrant Service | 高风险令状执行 | 调度/任务类型。 |
 | VIP Escort | VIP 护送 |  |
 | Rapid Deployment | 快速部署 | 炸弹模式。 |
-| CO-OP | 合作模式 |  |
-| COOP | 合作模式 |  |
+| CO-OP / COOP | 合作模式 |  |
 | COOP QMM | 合作模式 QMM |  |
 | Smash And Grab | 夺包撤离 | 扩展包多人模式。 |
 | Training | 训练 |  |
@@ -134,22 +127,17 @@
 | C2 | C2 | 单独出现时保留。 |
 | C2 (x3) | C2（x3） |  |
 | C2 Explosion | C2 爆炸 | 伤害类型/事件名。 |
-| 9mm SMG | 9 毫米冲锋枪 |  |
-| 9mm Sub-Machine Gun | 9 毫米冲锋枪 | 与 `9mm SMG` 统一。 |
-| Suppressed 9mm SMG | 消音 9 毫米冲锋枪 | 与 Silenced 统一。 |
-| Silenced 9mm Sub-Machine Gun | 消音 9 毫米冲锋枪 |  |
+| 9mm SMG / 9mm Sub-Machine Gun | 9 毫米冲锋枪 |  |
+| Suppressed 9mm SMG / Silenced 9mm Sub-Machine Gun | 消音 9 毫米冲锋枪 |  |
 | .45 SMG | .45 冲锋枪 |  |
 | Colt M4A1 Carbine | 柯尔特 M4A1 卡宾枪 |  |
 | Colt M4 Carbine | 柯尔特 M4 卡宾枪 |  |
 | GB36s Assault Rifle | GB36s 突击步枪 |  |
-| Benelli M4 Super90 | 贝内利 M4 超级 90 | 与 `Super 90` 写法统一。 |
-| Benelli M4 Super 90 | 贝内利 M4 超级 90 |  |
-| Benelli M1 Super90 | 贝内利 M1 超级 90 | 与 `Super 90` 写法统一。 |
-| Benelli M1 Super 90 | 贝内利 M1 超级 90 |  |
+| Benelli M4 Super90 / Super 90 | 贝内利 M4 超级 90 |  |
+| Benelli M1 Super90 / Super 90 | 贝内利 M1 超级 90 |  |
 | Nova Pump Shotgun | 新星泵动式霰弹枪 |  |
 | Less Lethal Shotgun | 低致命性霰弹枪 | 不用 `非致命性`。 |
-| Pepper-ball | 辣椒球枪 | `Pepper` 统一译为 `辣椒`。 |
-| Pepper-ball Gun | 辣椒球枪 |  |
+| Pepper-ball / Pepper-ball Gun | 辣椒球枪 | `Pepper` 统一译为 `辣椒`。 |
 | Colt M1911 Handgun | 柯尔特 M1911 手枪 |  |
 | VIP Colt M1911 Handgun | VIP 柯尔特 M1911 手枪 |  |
 | 9mm Handgun | 9 毫米手枪 |  |
@@ -181,23 +169,17 @@
 
 | 英文 | 简体中文 | 备注 |
 |---|---|---|
-| Door Wedge | 门楔 |  |
-| Wedge | 门楔 |  |
-| Optiwand | 窥视镜 |  |
-| opti-wand | 窥视镜 |  |
+| Door Wedge / Wedge | 门楔 |  |
+| Optiwand / opti-wand | 窥视镜 |  |
 | Pepper Spray | 辣椒喷雾 |  |
-| Stinger | 刺痛弹 |  |
-| Sting Grenade | 刺痛弹 |  |
-| CS Gas | 催泪弹 |  |
-| CS Gas Grenade | 催泪弹 |  |
+| Stinger / Sting Grenade | 刺痛弹 |  |
+| CS Gas / CS Gas Grenade | 催泪弹 |  |
 | Tear gas | 催泪气体 |  |
-| Flashbang | 闪光弹 |  |
-| Flashbang Grenade | 闪光弹 |  |
+| Flashbang / Flashbang Grenade | 闪光弹 |  |
 | Breaching Shotgun | 破门霰弹枪 |  |
 | Shotgun | 霰弹枪 |  |
 | Toolkit | 工具钳 | 开锁、拆弹、移除门楔。 |
-| Zip-cuffs | 手铐 | 装备名；描述材质时写作 `塑料手铐`。 |
-| ZipCuff | 手铐 | 同一装备的另一种拼写。 |
+| Zip-cuffs / ZipCuff | 手铐 | 描述材质时写作 `塑料手铐`。 |
 | Tactical Aid | 战术辅助 | 装备槽位。 |
 | Breaching Device | 破门装备 | 装备槽位。 |
 | Head Protection | 头部防护 | 装备槽位。 |
@@ -211,8 +193,7 @@
 | Heavy Armor | 重型护甲 |  |
 | Light Armor | 轻型护甲 |  |
 | No Armor | 无护甲 |  |
-| NIGHT VISION | 夜视镜 | 装备名。 |
-| NVGs | 夜视镜 | 缩写，描述中同译。 |
+| NIGHT VISION / NVGs | 夜视镜 |  |
 | Tactical flashlight | 战术手电筒 |  |
 | Tactical eyewear | 战术眼镜 |  |
 | Body armor | 防弹衣 |  |
@@ -221,8 +202,7 @@
 
 | 英文 | 简体中文 | 备注 |
 |---|---|---|
-| Ammo | 弹药 |  |
-| Ammunition | 弹药 |  |
+| Ammo / Ammunition | 弹药 |  |
 | FMJ | FMJ | 物品名保留 `FMJ`。 |
 | Full Metal Jacket | 全金属被甲弹 | 说明文本可展开。 |
 | JHP | JHP | 物品名保留 `JHP`。 |
@@ -237,17 +217,16 @@
 | .357 Magnum JHP | .357 马格南 JHP |  |
 | .50 AE FMJ | .50 AE FMJ |  |
 | .50 AE JHP | .50 AE JHP |  |
-| 00 Buck | 00 鹿弹 |  |
-| 00 Buckshot | 00 鹿弹 |  |
+| 00 Buck / 00 Buckshot | 00 鹿弹 |  |
 | 12 Gauge Slug | 12 铅径独头弹 |  |
 | Frangible Breaching Shot | 易碎破门弹 |  |
 | OC-Ball | 辣椒球 |  |
 | Beanbags | 豆袋弹 |  |
-| Cartridge | 弹匣 | 仅指电击枪的一次性弹匣；普通枪弹语境不可套用。 |
+| Cartridge | 电击弹匣 | 电击枪专用。 |
 | Baton | 警棍弹 | 40mm 弹药。 |
 | Armor piercing | 穿甲 |  |
 | Penetration | 穿透力 |  |
-| Stopping power | 停止力 |  |
+| Stopping power | 制止力 |  |
 | Muzzle velocity | 枪口初速 |  |
 | Rate of fire | 射速 |  |
 | Magazine | 弹匣 |  |
@@ -274,18 +253,17 @@
 | Zoom | 缩放 |  |
 | Toggle Flashlight | 切换手电筒 |  |
 | Use | 使用 |  |
-| Deploy | 部署 | 键位或菜单统称；具体装备按动作译作 `投掷`、`安放` 或 `使用`。 |
+| Deploy | 部署 | 键位和菜单用；语音按动作译作 `投掷`、`安放`、`放置` 或 `使用`。 |
 | Breaching | 破门 |  |
 | Throw Lightstick | 投掷荧光棒 |  |
 | Command group | 命令组 | 指切换红队、蓝队或全队的命令目标。 |
 | Viewport | 视窗 | 队员或狙击手的画面窗口。 |
 | Sniper View | 狙击手视窗 |  |
-| Reticle | 准星 | HUD 瞄准/互动提示。 |
-| Crosshair | 准星 | HUD 语境，与 `Reticle` 统一。 |
+| Reticle / Crosshair | 准星 | HUD 瞄准/互动提示。 |
 | Reticle Accuracy | 准星精度 | 训练说明。 |
 | Accuracy | 精度 | 射击、投掷语境。 |
 | Accurate fire | 精准射击 |  |
-| Objectives & Scores | 目标与分数 |  |
+| Objectives & Scores | 任务目标与分数 |  |
 | Graphic Command Interface | 图形命令界面 |  |
 | Quick Command | 快速命令 |  |
 | Initiate | 执行 | 暂存命令语境，不译作 `开始`。 |
@@ -310,7 +288,6 @@
 | Pick up Equipment | 拾取装备 | 动作反馈。 |
 | Pick Lock | 开锁 | 工具钳动作。 |
 | Mirror Under Door | 窥视门后 | 窥视镜指令。 |
-| Deploy Wedge | 部署门楔 |  |
 | Breach Door | 破门 | 动作反馈。 |
 | Set Charge | 安放炸药 | C2 动作。 |
 | Remove C2 Charge | 移除 C2 炸药 |  |
@@ -337,9 +314,7 @@
 
 | 英文 | 简体中文 | 备注 |
 |---|---|---|
-| Copy | 收到 |  |
-| Roger | 收到 | 不必与 `Copy` 刻意区分。 |
-| Roger that | 收到 |  |
+| Copy / Roger / Roger that | 收到 |  |
 | Understood | 明白 |  |
 | On it | 马上办 | 独立回应；句中可按语气写作 `正在处理`。 |
 | Affirmative | 是 |  |
@@ -349,17 +324,16 @@
 | In position | 已就位 |  |
 | Moving | 正在移动 | 命令回应；可结合方向译作 `正在前进`、`正在赶来`。 |
 | On our way | 正在前往 |  |
-| Be advised | 注意 | 无线电提示语，不直译为 `被告知`。 |
+| Be advised | 注意 | 无线电提示语。 |
 | Reporting | 报告 / 报到 | 汇报情况用 `报告`；人员自报到场用 `报到`。 |
 | A to B | A 呼叫 B | 无线电呼叫格式。 |
 | This is A | 这里是 A |  |
 | Gold | 金队 | 口头呼号，指红蓝两队组成的全队；界面功能标签用 `全队`。 |
 | Lead | 队长 | 作为称呼或呼号时，指玩家控制的小队指挥者。 |
-| Contact | 目标 / 人员 | 身份未明的可见人员；不要直译为 `接触目标`。 |
+| Contact | 目标 / 人员 | 身份未明的可见人员。 |
 | Contact spotted | 发现目标 |  |
 | Contact has complied | 目标已服从 | 身份确认后可按角色改为 `嫌犯` 或 `平民`。 |
-| Secured | 已控制 / 已收缴 | 人员译 `已控制`；武器、证据译 `已收缴`。 |
-| Complied | 已服从 |  |
+| Secured | 已控制 / 已收缴 / 已收集 | 分别用于人员、武器、证据。 |
 | Down | 倒下 | 状态报告，不擅自判断死亡或受伤。 |
 | Officer down | 警员倒下 |  |
 | Suspect down | 嫌犯倒下 |  |
@@ -370,8 +344,7 @@
 | Medical attention | 医疗处置 |  |
 | Breacher | 破门手 |  |
 | Trailers | 后队 / 接应人员 | 随队行动时指后队；TOC 回应中指后续接应人员。 |
-| Drop your weapon | 放下武器 |  |
-| Drop your weapons | 放下武器 |  |
+| Drop your weapon(s) | 放下武器 |  |
 | Get down | 趴下 |  |
 | Hands up | 举起手 |  |
 | Stay down | 趴着别动 |  |
@@ -393,17 +366,14 @@
 | Failed | 已失败 |  |
 | Ready | 已就绪 |  |
 | Not Ready | 未就绪 |  |
-| Not Available | 不可用 | 状态标签可写作 `【不可用】`。 |
+| Not Available / Unavailable | 不可用 | 状态标签可写作 `【不可用】`。 |
 | Loading | 正在加载 |  |
 | Connecting | 正在连接 |  |
 | Downloading | 正在下载 |  |
 | Main Menu | 主菜单 |  |
 | Mission Results | 任务结果 |  |
 | Briefing | 简报 |  |
-| Objectives | 目标 | 简报分页。 |
 | Entry | 突入 | 简报分页。 |
-| Suspects | 嫌犯 | 简报分页。 |
-| Civilians | 平民 | 简报分页。 |
 | Timeline | 时间线 | 简报分页。 |
 | Event | 事件 | 时间线列名。 |
 | Detail | 详情 | 时间线列名。 |
@@ -415,8 +385,6 @@
 | Abort | 中止 |  |
 | End Game | 结束游戏 |  |
 | Debrief | 汇报 | 任务结算界面。 |
-| Scores | 分数 | 多人结算页。 |
-| Voting | 投票 | 多人页面。 |
 | Apply | 应用 |  |
 | Cancel | 取消 |  |
 | OK | 确定 |  |
@@ -480,7 +448,6 @@
 | None | 无 |  |
 | Any | 任意 |  |
 | Default | 默认 |  |
-| Unavailable | 不可用 | 状态标签可写作 `【不可用】`。 |
 | CD Key | CD 密钥 |  |
 | GameSpy | GameSpy |  |
 | Stat-tracking | 统计追踪 |  |
@@ -491,12 +458,12 @@
 | 英文 | 简体中文 | 备注 |
 |---|---|---|
 | Complete Mission | 完成任务 |  |
-| Score of A required to advance | 需要 A 分才能过关 | |
-| Required score: A | 所需分数：A | |
+| Score of A required to advance | 需要 A 分才能过关 |  |
+| Required score: A | 所需分数：A |  |
 | Suspects arrested | 已逮捕嫌犯 |  |
 | Suspects incapacitated | 嫌犯丧失行动能力 |  |
-| Suspects neutralized | 已制服嫌犯 |  |
-| No suspects neutralized | 未制服嫌犯 |  |
+| Suspects neutralized | 已制伏嫌犯 |  |
+| No suspects neutralized | 未制伏嫌犯 |  |
 | No civilians injured | 无平民受伤 |  |
 | No officers down | 无警员倒下 |  |
 | Player uninjured | 玩家未受伤 |  |
@@ -549,14 +516,13 @@
 | OCCB | OCCB | Organized Crime Control Bureau，有组织犯罪控制局。 |
 | Vice | 风化组 | 警方部门语境。 |
 | Handler | 联络人 | 卧底/线人联络语境。 |
-| Sierra One | 山脉一号 | 狙击手/观察点呼号。 |
-| Sierra Two | 山脉二号 | 狙击手/观察点呼号。 |
+| Sierra One | S1 | 狙击手/观察点呼号。 |
+| Sierra Two | S2 | 狙击手/观察点呼号。 |
 | Visual | 目视 | 狙击手/观察点无线电语境，如 `Lost visual` 译作 `失去目视`。 |
 | Entry team | 突入小队 |  |
 | Tactical entry | 战术突入 | 任务时间线和无线电语境。 |
 | Go tactical | 采取战术行动 |  |
-| Containment perimeter | 封锁线 |  |
-| Perimeter | 封锁线 |  |
+| Containment perimeter / Perimeter | 封锁线 |  |
 | High ground | 制高点 |  |
 | Cover / Coverage | 监视 | 制高点（狙击手）支援语境。 |
 | Arrest warrant | 逮捕令 |  |
@@ -574,7 +540,7 @@
 | Precise numbers are unknown | 具体人数不详 |  |
 | Side A, Level B | 第 A 面第 B 层 |  |
 | Sex | 性别 | 人物资料字段，写作 `性别：男/女`。 |
-| Descent | 种族 | 人物资料字段，写作 `种族：欧洲裔/亚洲裔/西班牙裔/拉丁裔`。 |
+| Descent | 族裔 | 人物资料字段，写作 `族裔：欧洲人/亚洲人/西班牙人`。 |
 | Hair | 头发 | 人物资料字段。 |
 | Eyes | 眼睛 | 人物资料字段。 |
 | DOB | 出生日期 | 日期写作 `1999 年 1 月 1 日`。 |
@@ -600,16 +566,13 @@
 | Detective Walsh | 沃尔什警探 | 职衔称呼。 |
 | Louie Baccus | 路易·巴克斯 |  |
 | Allen Kruse | 艾伦·克鲁斯 |  |
-| Simon Gowan | 西蒙·高恩 |  |
-| Simon Grover | 西蒙·高恩 | 英文源与 Simon Gowan 不一致时，统一同一人物译名。 |
+| Simon Gowan / Simon Grover | 西蒙·高恩 | 英文源拼写不一。 |
 | Collins | 柯林斯 |  |
 | Lieutenant Bonds | 邦兹警督 | 职衔称呼。 |
 | Sonny Bonds | 桑尼·邦兹 |  |
 | Jean Trouffant | 让·特鲁方 |  |
-| Theodore Sturgeon | 西奥多·斯特金 |  |
-| Theodore Sterling | 西奥多·斯特金 | 英文源与 Theodore Sturgeon 不一致时，统一同一人物译名。 |
-| James Betincourt | 詹姆斯·贝廷库尔 |  |
-| James Bettencourt | 詹姆斯·贝廷库尔 | 英文源与 James Betincourt 不一致时，统一同一人物译名。 |
+| Theodore Sturgeon / Theodore Sterling | 西奥多·斯特金 | 英文源拼写不一。 |
+| James Betincourt / James Bettencourt | 詹姆斯·贝廷库尔 | 英文源拼写不一。 |
 | Kevin Halskey | 凯文·哈尔斯基 |  |
 | Charles Betincourt | 查尔斯·贝廷库尔 |  |
 | Lawrence Adams | 劳伦斯·亚当斯 |  |
@@ -622,8 +585,7 @@
 | Warren Rooney | 沃伦·鲁尼 |  |
 | Gary Altman | 加里·奥特曼 |  |
 | Alice Jenkins | 爱丽丝·詹金斯 |  |
-| Willis Fischer | 威利斯·菲舍尔 |  |
-| Willis Fillinger | 威利斯·菲舍尔 | 英文源与 Willis Fischer 不一致时，统一同一人物译名。 |
+| Willis Fischer / Willis Fillinger | 威利斯·菲舍尔 | 英文源拼写不一。 |
 | Heidi Rosenstein | 海蒂·罗森斯坦 |  |
 | Kim Dong Yin | 金东寅 |  |
 | Lawrence Fairfax | 劳伦斯·费尔法克斯 |  |
@@ -681,12 +643,10 @@
 | Sellers St | 塞勒斯街 | `St` 为 Street。 |
 | Newbury St. | 纽伯里街 | `St.` 为 Street。 |
 | Gower Street | 高尔街 |  |
-| Front Door | 前门 | 突入点。 |
-| Back Door | 后门 | 突入点。 |
+| Front Door / Front Entrance | 前门 | 突入点。 |
+| Back Door / Rear Entrance | 后门 | 突入点。 |
 | Rear Alley | 后巷 | 突入点。 |
 | Main Entrance | 正门 | 突入点，具体入口门时使用。 |
-| Front Entrance | 前门 | 突入点。 |
-| Rear Entrance | 后门 | 突入点。 |
 | Side Entrance | 侧门 | 突入点。 |
 | Service Entrance | 服务入口 | 突入点。 |
 | Main Lobby | 主大厅 |  |

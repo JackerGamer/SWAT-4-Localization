@@ -7,7 +7,7 @@
 | 路径 | 说明 |
 | --- | --- |
 | `sch/` | 简体中文译文 |
-| `tch/` | 繁体中文译文，在原版繁中译文基础上修订 |
+| `tch/` | 繁体中文译文，在台版（松岗）译文基础上修订 |
 | `int/` | 英文原文，翻译依据 |
 | `<语言>/base/` | 原版，对应游戏的 `Content/System/` |
 | `<语言>/expansion/` | 资料片，对应游戏的 `ContentExpansion/System/` |
@@ -59,6 +59,6 @@ py build_fonts.py --game "<SWAT 4 安装目录>" --install
 
 - 脚本与工具：[MIT](LICENSE)。
 - 简体中文译文（`sch/`）与 `STYLE_GUIDE.md`：[CC BY-NC-SA 4.0](LICENSE-TRANSLATIONS)。
-- `int/` 来自原版游戏；`tch/` 基于原版繁中译文修订。原文权利归原权利人所有。
+- `int/` 来自原版游戏；`tch/` 基于台版译文修订。原文权利归原权利人所有。
 
 本项目为非官方玩家作品，与《SWAT 4》的权利人无关联。

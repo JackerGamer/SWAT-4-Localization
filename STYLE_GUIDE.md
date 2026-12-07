@@ -453,6 +453,7 @@
 | GameSpy | GameSpy | GameSpy |  |
 | Stat-tracking | 统计追踪 | 統計追蹤 |  |
 | Profile | 个人资料 | 資料檔 / 個人資料 |  |
+| KEY: | 格式代码： | 格式代碼： | 任务备注格式说明。 |
 
 ## 流程与评分
 
@@ -616,7 +617,9 @@
 | Qwik Fuel Convenience Store | 快克燃料便利店 | 魁客加油站便利商店 |  |
 | A-Bomb Nightclub | 原子弹夜总会 | 原子彈夜總會 |  |
 | Victory Imports Auto Center | 胜利进口汽车中心 | 勝利進口汽車維修中心 |  |
-| Red Library Offices | 红色图书馆办公室 | 紅色圖書館辦公室 |  |
+| Red Library Offices | 红库办公室 | 紅色圖書館辦公室 | 关卡名。 |
+| Red Library | 红库 | 紅色圖書館 | 数据存储软件公司。 |
+| Red Library Inc. | 红库公司 | 紅色圖書館公司 |  |
 | Northside Vending and Amusements | 北区售货与游戏厅 | 北方銷售與娛樂有限公司 |  |
 | Northside Vending | 北区售货 | 北方銷售與娛樂有限公司 | 短名。 |
 | Westfield | 韦斯特菲尔德 | 威斯特弗 | 地名音译。 |

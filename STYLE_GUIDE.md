@@ -73,7 +73,7 @@
 | Morale | 士气 | 士氣 | AI 服从机制。 |
 | Arrest | 逮捕 | 逮捕 |  |
 | Capture | 抓住 | 抓住 | VIP 模式中指嫌犯控制 VIP。 |
-| Kill | 杀死 / 击杀 | 殺死 | 规则、剧情用 `杀死`；多人/对战用 `击杀`。 |
+| Kill | 杀死 / 击杀 | 殺死 | 单人用 `杀死`；多人用 `击杀`。 |
 | Rescue | 营救 | 解救 | 任务目标短文案；简报正文可用 `救出`、`解救`。 |
 | Escort | 护送 | 護送 |  |
 | Escape point | 撤离点 | 逃離點 | VIP 语境。 |
@@ -461,15 +461,15 @@
 |---|---|---|---|
 | Score of A required to advance | 需要 A 分才能过关 | 需要獲得A分，才能進階 |  |
 | Required score: A | 所需分数：A | 需要分數：A |  |
-| Suspects arrested | 已逮捕嫌犯 | 逮捕嫌犯 |  |
+| Suspects arrested | 逮捕嫌犯 | 逮捕嫌犯 |  |
 | Suspects incapacitated | 嫌犯丧失行动能力 | 嫌犯無法行動 |  |
-| Suspects neutralized | 已制伏嫌犯 | 嫌犯已死亡 |  |
-| No suspects neutralized | 未制伏嫌犯 | 沒有嫌犯死亡 |  |
+| Suspects neutralized | 嫌犯死亡 | 嫌犯已死亡 |  |
+| No suspects neutralized | 无嫌犯死亡 | 沒有嫌犯死亡 |  |
 | No civilians injured | 无平民受伤 | 沒有市民受傷 |  |
 | No officers down | 无警员倒下 | 沒有警官倒地 |  |
 | Player uninjured | 玩家未受伤 | 玩家沒有受傷 |  |
-| All weapons secured | 已收缴所有武器 | 收繳所有武器 |  |
-| All evidence secured | 已收集所有证据 | 收繳所有證據 |  |
+| All weapons secured | 收缴所有武器 | 收繳所有武器 |  |
+| All evidence secured | 收集所有证据 | 收繳所有證據 |  |
 | Unauthorized use of deadly force | 未经授权使用致命武力 | 未經許可使用致命武力 |  |
 | Unauthorized use of force | 未经授权使用武力 | 未經許可使用武力 |  |
 | Failed to report a downed officer | 未报告倒下的警员 | 沒有回報倒地的警官 |  |

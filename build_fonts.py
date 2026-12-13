@@ -53,8 +53,6 @@ FONTS = (
     ("pixbd1600x1200", "pixbd", 23, 18, 20),
 )
 LCD_FONTS = ("SwatLCD800x600", "SwatLCD1024x768", "SwatLCD1280x1024", "SwatLCD1600x1200")
-# Characters MiSans lacks, drawn with a look-alike glyph.
-SUBSTITUTES = {"\u2027": "\u00b7"}  # ‧ hyphenation point -> · middle dot
 PAGE_SIZE = 512
 
 # --------------------------------------------------------------------------
@@ -388,18 +386,17 @@ def render_font(name, source, cell, baseline, em, characters):
     glyphs, missing, clipped = {}, [], []
     for code in sorted(set(range(32, 256)) | {ord(c) for c in characters}):
         character = chr(code)
-        drawn = SUBSTITUTES.get(character, character)
-        if ord(drawn) not in cmap:
+        if code not in cmap:
             if code >= 256 or character in characters:
                 missing.append(character)
             continue
-        advance = max(1, round(font.getlength(drawn)))
-        left, _, right, _ = font.getbbox(drawn, anchor="ls")
+        advance = max(1, round(font.getlength(character)))
+        left, _, right, _ = font.getbbox(character, anchor="ls")
         origin = max(0, -left)
         width = max(advance, right + origin, 1)
         pad = em
         canvas = Image.new("L", (width + 2 * pad, cell + 2 * pad))
-        ImageDraw.Draw(canvas).text((pad + origin, pad + baseline), drawn, font=font, fill=255, anchor="ls")
+        ImageDraw.Draw(canvas).text((pad + origin, pad + baseline), character, font=font, fill=255, anchor="ls")
         pixels = np.array(canvas)
         image = pixels[pad:pad + cell, pad:pad + width]
         if pixels.sum() != image.sum() and (code < 128 or character in characters):

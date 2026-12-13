@@ -11,7 +11,8 @@
 | `int/` | 英文原文，翻译依据 |
 | `<语言>/base/` | 原版，对应游戏的 `Content/System/` |
 | `<语言>/expansion/` | 资料片，对应游戏的 `ContentExpansion/System/` |
-| `STYLE_GUIDE.md` | 风格指南与术语表 |
+| `STYLE_GUIDE.md` | 风格指南 |
+| `glossary.csv` | 术语表 |
 | `build_fonts.py` | 生成中文字体包 |
 
 语言目录名即游戏的语言代码。
@@ -44,12 +45,9 @@ py build_fonts.py --game "<SWAT 4 安装目录>" --install
 
 ## 参与翻译
 
-先阅读 [`STYLE_GUIDE.md`](STYLE_GUIDE.md)，并注意：
+先阅读 [`STYLE_GUIDE.md`](STYLE_GUIDE.md) 和 [`glossary.csv`](glossary.csv)，并注意：
 
-- 以英文原文为准，简体和繁体不要直接互相转换。
 - 保持 UTF-16 LE（带 BOM）编码和 CRLF 换行。
-- 含中文的文本里，空格用不换行空格（U+00A0），否则游戏不能在中文处换行。
-- 保留标记、占位符、资源路径和配置语法。
 - `GUI`、`SwatAmmo`、`SwatProtectiveEquipment` 由原版和资料片共用，`base/` 与 `expansion/` 中的两份须保持一致。
 - 用到新字符后要重新生成字体，否则游戏中显示为空白。
 
@@ -58,7 +56,7 @@ py build_fonts.py --game "<SWAT 4 安装目录>" --install
 ## 许可
 
 - 脚本与工具：[MIT](LICENSE)。
-- 简体中文译文（`sch/`）与 `STYLE_GUIDE.md`：[CC BY-NC-SA 4.0](LICENSE-TRANSLATIONS)。
+- 简体中文译文（`sch/`）、`STYLE_GUIDE.md` 与 `glossary.csv`：[CC BY-NC-SA 4.0](LICENSE-TRANSLATIONS)。
 - `int/` 来自原版游戏；`tch/` 基于台版译文修订。原文权利归原权利人所有。
 
 本项目为非官方玩家作品，与《SWAT 4》的权利人无关联。

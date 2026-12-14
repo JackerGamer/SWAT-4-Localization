@@ -5,7 +5,7 @@
 核心术语,Civilian,平民,市民,
 核心术语,Hostage,人质,人質,
 核心术语,VIP,VIP,VIP,
-核心术语,Element,小队,分隊,红蓝两队合称
+核心术语,Element,小队,分隊,红蓝两队合称，简体命令界面用“全队”
 核心术语,Red Team,红队,紅隊,
 核心术语,Blue Team,蓝队,藍隊,
 核心术语,Leader,队长,領隊,
@@ -26,7 +26,7 @@
 核心术语,Backup Weapon,副武器,次要武器,
 核心术语,Secondary Weapon,副武器,次要武器,
 核心术语,Backup Ammo,副武器弹药,次要彈藥,
-核心术语,Evidence,证据,證據,动词用“收集”
+核心术语,Evidence,证据,證據,简体动词用“收集”
 核心术语,Weapon secured,武器已收缴,武器已收繳,
 核心术语,Secure Evidence,收集证据,收繳證據,
 核心术语,Report status to TOC,向 TOC 报告状态,回報狀況給TOC,
@@ -34,9 +34,9 @@
 核心术语,Command Post,指挥所,指揮所,
 核心术语,CP,指挥所,指揮所,Command Post
 核心术语,CP,封锁线,封鎖線,Containment Perimeter
-核心术语,Adam,A,亞當,与数字连用，如“32A”
+核心术语,Adam,A,亞當,与数字连用，简体如“32A”
 核心术语,Adam,A 车,A車,单独出现
-核心术语,Boy,B,B車,单独出现译“B 车”
+核心术语,Boy,B 车,B車,单独出现
 核心术语,Truck 1,1 号卡车,1號卡車,
 核心术语,DOA,死亡,已死亡,状态
 核心术语,DOA,死者,已死亡,指人
@@ -48,13 +48,13 @@
 核心术语,Incapacitated,丧失行动能力,喪失行動能力,
 核心术语,Injured,受伤,受傷,
 核心术语,Healthy,健康,健康,
-核心术语,Neutralized,已制伏,制伏,对象死亡时用“杀死”或“击杀”
+核心术语,Neutralized,已制伏,制伏,简体评分用“死亡”，多人击杀提示用“击杀”
 核心术语,Morale,士气,士氣,
 核心术语,Arrest,逮捕,逮捕,
 核心术语,Capture,抓住,抓住,
-核心术语,Kill,杀死,殺死,单人
-核心术语,Kill,击杀,殺死,多人
-核心术语,Rescue,营救,解救,简报可用“救出”“解救”
+核心术语,Kill,杀死,殺死,单人及语音
+核心术语,Kill,击杀,殺死,多人提示与计分
+核心术语,Rescue,营救,解救,简体简报可用“救出”“解救”
 核心术语,Escort,护送,護送,
 核心术语,Escape point,撤离点,逃離點,
 核心术语,Exit,出口,出口,
@@ -121,7 +121,7 @@
 武器,Benelli M1 Super90,贝内利 M1 超级 90,貝內利M1超級90,
 武器,Benelli M1 Super 90,贝内利 M1 超级 90,貝內利M1超級90,
 武器,Nova Pump Shotgun,新星泵动式霰弹枪,超新星散彈槍,
-武器,Less Lethal Shotgun,低致命性霰弹枪,非致命散彈槍,不用“非致命”
+武器,Less Lethal Shotgun,低致命性霰弹枪,非致命散彈槍,简体不用“非致命”
 武器,Pepper-ball,辣椒球枪,胡椒球槍,
 武器,Pepper-ball Gun,辣椒球枪,胡椒球槍,
 武器,Colt M1911 Handgun,柯尔特 M1911 手枪,科特M1911自動手槍,
@@ -132,7 +132,7 @@
 武器,Stingray,眼镜蛇,眼鏡蛇,即 Cobra Stun Gun
 武器,40mm Grenade Launcher,40 毫米榴弹发射器,40毫米榴彈發射器,
 武器,5.7x28mm Submachine Gun,5.7×28 毫米冲锋枪,5.7×28毫米衝鋒槍,
-武器,Colt Accurized Rifle,柯尔特精准步枪,科特精準型步槍,简称 CAR
+武器,Colt Accurized Rifle,柯尔特精准步枪,科特精準型步槍,简体简称 CAR
 武器,Mark 19 Semi-Automatic Pistol,马克 19 半自动手枪,馬克19半自動手槍,
 武器,5.56mm Light Machine Gun,5.56 毫米轻机枪,5.56毫米輕機槍,
 武器,9mm Machine Pistol,9 毫米冲锋手枪,9毫米自動手槍,
@@ -145,7 +145,7 @@
 武器,Gal Sub-machinegun,加尔冲锋枪,Gal衝鋒槍,
 武器,AK-47 Machinegun,AK-47 步枪,AK-47步槍,指全自动型
 武器,AK74,AK-74,AK74,
-武器,AK74su,AKS-74U,AK74su,按通用枪名
+武器,AK74su,AKS-74U,AK74su,简体按通用枪名
 武器,GB53,GB53,GB53,
 武器,SLP 40,SLP 40,SLP 40,
 武器,Cheetah N9,猎豹 N9,Cheetah N9,
@@ -164,8 +164,8 @@
 装备与战术工具,Breaching Shotgun,破门霰弹枪,破門散彈槍,
 装备与战术工具,Shotgun,霰弹枪,散彈槍,
 装备与战术工具,Toolkit,工具钳,工具箱,
-装备与战术工具,Zip-cuffs,手铐,束帶,描述材质时用“塑料手铐”
-装备与战术工具,ZipCuff,手铐,束帶,描述材质时用“塑料手铐”
+装备与战术工具,Zip-cuffs,手铐,束帶,简体描述材质时用“塑料手铐”
+装备与战术工具,ZipCuff,手铐,束帶,简体描述材质时用“塑料手铐”
 装备与战术工具,Tactical Aid,战术辅助,戰術性支援,
 装备与战术工具,Breaching Device,破门装备,爆破裝置,
 装备与战术工具,Head Protection,头部防护,頭部防護,
@@ -207,14 +207,14 @@
 弹药与弹道术语,OC-Ball,辣椒球,OC-球,
 弹药与弹道术语,Beanbags,豆袋弹,豆袋彈,
 弹药与弹道术语,Cartridge,电击弹匣,電極棒,电击枪
-弹药与弹道术语,Baton,警棍弹,鎮暴用塑膠子彈,40mm 弹药
+弹药与弹道术语,Baton,警棍弹,鎮暴用塑膠子彈,40 毫米弹药
 弹药与弹道术语,Armor piercing,穿甲,穿甲,
 弹药与弹道术语,Penetration,穿透力,穿透力,
 弹药与弹道术语,Stopping power,制止力,制止力,
 弹药与弹道术语,Muzzle velocity,枪口初速,初速,
 弹药与弹道术语,Rate of fire,射速,射速,
 弹药与弹道术语,Magazine,弹匣,彈匣,
-弹药与弹道术语,Shell,霰弹,子彈,空壳译“弹壳”
+弹药与弹道术语,Shell,霰弹,子彈,
 弹药与弹道术语,Slug,独头弹,獨頭彈,
 弹药与弹道术语,Buckshot pellet,鹿弹弹丸,鉛彈彈丸,
 弹药与弹道术语,Blunt-force trauma,钝力创伤,鈍擊,
@@ -232,7 +232,7 @@
 命令与操作,Zoom,缩放,縮放,
 命令与操作,Toggle Flashlight,切换手电筒,切換手電筒開關,
 命令与操作,Use,使用,使用,
-命令与操作,Deploy,部署,使用,语音按动作译“投掷”“安放”等
+命令与操作,Deploy,部署,使用,简体语音按动作译“投掷”“安放”等
 命令与操作,Breaching,破门,破門,
 命令与操作,Throw Lightstick,投掷荧光棒,丟出螢光棒,
 命令与操作,Command group,命令组,命令隊伍,
@@ -263,7 +263,7 @@
 命令与操作,Yell for compliance,喊话要求服从,威喝,
 命令与操作,Comply,服从,配合,
 命令与操作,Restrain,约束,逮捕,
-命令与操作,Cuff,上铐,銬起來,不用“上手铐”
+命令与操作,Cuff,上铐,銬起來,简体不用“上手铐”
 命令与操作,Interact,互动,互動,
 命令与操作,Pick up Equipment,拾取装备,撿取裝備,
 命令与操作,Pick Lock,开锁,開鎖,
@@ -299,30 +299,29 @@
 无线电与现场口令,Roger,收到,收到,
 无线电与现场口令,Roger that,收到,收到,
 无线电与现场口令,Understood,明白,了解,
-无线电与现场口令,On it,马上办,進行中,句中可译“正在处理”
+无线电与现场口令,On it,马上办,進行中,简体句中可译“正在处理”
 无线电与现场口令,Affirmative,是,收到,
 无线电与现场口令,Negative,不行,不行,
 无线电与现场口令,Negative,无法执行,沒辦法,榴弹发射器缺弹时
-无线电与现场口令,Stand by,稍候,待命,对通话对象
-无线电与现场口令,Stand by,待命,待命,要求单位等待
+无线电与现场口令,Stand by,待命,待命,
 无线电与现场口令,Standing by,待命,待命,
 无线电与现场口令,In position,已就位,已就定位,
-无线电与现场口令,Moving,正在移动,前進中,可译“正在前进”“正在赶来”
+无线电与现场口令,Moving,正在移动,前進中,“moving to you”简体译“向你靠拢”
 无线电与现场口令,On our way,正在前往,前進中,
 无线电与现场口令,Be advised,注意,請注意,
 无线电与现场口令,Reporting,报告,報告,繁体也作“回報”
 无线电与现场口令,A to B,A 呼叫 B,A呼叫B,
 无线电与现场口令,This is A,这里是 A,這裡是A,
-无线电与现场口令,Gold,金队,全隊,红蓝两队合称，界面用“全队”
+无线电与现场口令,Gold,金队,全隊,红蓝两队合称
 无线电与现场口令,Lead,队长,隊長,
 无线电与现场口令,Contact,目标,目標,身份未明
 无线电与现场口令,Contact,人员,目標,未持械
 无线电与现场口令,Contact spotted,发现目标,發現目標,
-无线电与现场口令,Contact has complied,目标已服从,目標願意聽從我們的指示,可按角色改为“嫌犯”或“平民”
+无线电与现场口令,Contact has complied,目标已服从,目標願意聽從我們的指示,可按角色改译
 无线电与现场口令,Secured,已控制,已被制伏,人员
 无线电与现场口令,Secured,已收缴,已收繳,武器、毒品
 无线电与现场口令,Secured,已收集,已收繳,证据
-无线电与现场口令,Down,倒下,倒地,不译作死亡或受伤
+无线电与现场口令,Down,倒下,倒地,简体不译作死亡或受伤，确认死亡时除外
 无线电与现场口令,Officer down,警员倒下,有警官倒地,
 无线电与现场口令,Suspect down,嫌犯倒下,嫌犯倒地,
 无线电与现场口令,Civilian down,平民倒下,有市民倒地,
@@ -352,8 +351,8 @@
 界面与状态,Failed,已失败,失敗,
 界面与状态,Ready,已就绪,就緒,
 界面与状态,Not Ready,未就绪,未就緒,
-界面与状态,Not Available,不可用,無法提供,标签作“【不可用】”；繁体也作“無法使用”
-界面与状态,Unavailable,不可用,無法提供,标签作“【不可用】”；繁体也作“無法使用”
+界面与状态,Not Available,不可用,無法提供,
+界面与状态,Unavailable,不可用,無法提供,简体标签作“【不可用】”；繁体也作“無法使用”
 界面与状态,Loading,正在加载,載入中,
 界面与状态,Connecting,正在连接,連結中,
 界面与状态,Downloading,正在下载,下載中,
@@ -420,7 +419,7 @@
 界面与状态,Version,版本,版本,
 界面与状态,Mod,模组,MOD,
 界面与状态,Map,地图,地圖,
-界面与状态,Level,关卡,關卡,不译“等级”
+界面与状态,Level,关卡,關卡,指地图；简体楼层译“层”，难度和技能译“等级”
 界面与状态,Mode,模式,模式,
 界面与状态,Author,作者,作者,
 界面与状态,Recommended Players,建议玩家数,建議玩家數,
@@ -482,7 +481,7 @@
 简报与任务文本,Forensic team,法医团队,法醫小組,
 简报与任务文本,CNT,CNT,CNT,危机谈判小组
 简报与任务文本,Negotiator,谈判员,談判專家,
-简报与任务文本,TCC,TCC,TCC,战术指挥中心
+简报与任务文本,TCC,TCC,TCC,原文无全称，疑为战术指挥中心
 简报与任务文本,HUD building,公共住宅楼,國宅,
 简报与任务文本,DA,地方检察官,地方檢察官,
 简报与任务文本,OCCB,OCCB,OCCB,有组织犯罪控制局
@@ -490,7 +489,7 @@
 简报与任务文本,Handler,联络人,聯絡人,
 简报与任务文本,Sierra One,S1,山脈一號,
 简报与任务文本,Sierra Two,S2,山脈二號,
-简报与任务文本,Visual,目视,位置,“Lost visual”译“失去目视”
+简报与任务文本,Visual,目视,位置,“Lost visual”简体译“失去目视”
 简报与任务文本,Entry team,突入小队,突入小隊,
 简报与任务文本,Tactical entry,战术突入,戰術作戰,
 简报与任务文本,Go tactical,采取战术行动,採取戰術行動,
@@ -512,13 +511,13 @@
 简报与任务文本,Accurate count,确切人数,確切人數,
 简报与任务文本,"Side A, Level B",第 A 面第 B 层,B樓第A面,繁体界面作“第A面，第B層”
 简报与任务文本,Sex,性别,性別,
-简报与任务文本,Descent,族裔,血統,如“欧洲人”“亚洲人”“西班牙人”
+简报与任务文本,Descent,族裔,血統,简体如“欧洲人”“亚洲人”“西班牙人”
 简报与任务文本,Hair,头发,髮色,
 简报与任务文本,Eyes,眼睛,眼睛,
 简报与任务文本,DOB,出生日期,生日,
-简报与任务文本,Height,身高,身高,如“5 英尺 6 英寸”
-简报与任务文本,Weight,体重,體重,数值后加“磅”
-简报与任务文本,Age,年龄,年齡,数值后加“岁”
+简报与任务文本,Height,身高,身高,简体如“5 英尺 6 英寸”
+简报与任务文本,Weight,体重,體重,简体数值后加“磅”
+简报与任务文本,Age,年龄,年齡,简体数值后加“岁”
 专名、地点与外观,Steven Reynolds,史蒂文·雷诺兹,史蒂芬·雷諾斯,
 专名、地点与外观,Reynolds,雷诺兹,雷諾斯,
 专名、地点与外观,Anthony Girard,安东尼·吉拉德,安東尼·吉羅德,
@@ -568,7 +567,7 @@
 专名、地点与外观,Alex Jimenez,亚历克斯·希门尼斯,亞力士·傑米尼茲,
 专名、地点与外观,Carl Sheary,卡尔·希里,卡爾·雪瑞,
 专名、地点与外观,Detective Sheary,希里警探,雪瑞警探,
-专名、地点与外观,Lian Niu,牛连,連牛,姓在后
+专名、地点与外观,Lian Niu,牛连,連牛,简体以 Niu 为姓
 专名、地点与外观,Kiril Stetchkov,基里尔·斯捷奇科夫,可瑞·斯代奇柯夫,
 专名、地点与外观,Todor Stetchkov,托多尔·斯捷奇科夫,吉夫·斯代奇柯夫,
 专名、地点与外观,Judge Rainer,雷纳法官,雷德法官,
